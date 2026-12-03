@@ -1,0 +1,3131 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-03 15:32:08",
+  "root": "E:\\CTF工具包",
+  "categories": [
+    {
+      "id": "recon",
+      "name": "信息收集",
+      "icon": "radar",
+      "color": "#38bdf8",
+      "desc": "端口扫描、目录爆破、资产发现",
+      "count": 5
+    },
+    {
+      "id": "web",
+      "name": "Web 安全",
+      "icon": "globe",
+      "color": "#a78bfa",
+      "desc": "抓包改包、漏洞扫描、WebShell、注入",
+      "count": 12
+    },
+    {
+      "id": "crypto",
+      "name": "密码与编码",
+      "icon": "key",
+      "color": "#f472b6",
+      "desc": "密码学、编码解码、CTF 编码工具",
+      "count": 17
+    },
+    {
+      "id": "stego",
+      "name": "隐写分析",
+      "icon": "image",
+      "color": "#34d399",
+      "desc": "图片/音频/文件隐写检测与提取",
+      "count": 15
+    },
+    {
+      "id": "forensics",
+      "name": "取证分析",
+      "icon": "search",
+      "color": "#fbbf24",
+      "desc": "流量、内存、文件与凭据取证",
+      "count": 13
+    },
+    {
+      "id": "reverse",
+      "name": "逆向工程",
+      "icon": "cpu",
+      "color": "#60a5fa",
+      "desc": "IDA、反编译、Android 逆向",
+      "count": 11
+    },
+    {
+      "id": "crack",
+      "name": "密码破解",
+      "icon": "unlock",
+      "color": "#f87171",
+      "desc": "压缩包与哈希密码恢复",
+      "count": 5
+    },
+    {
+      "id": "file",
+      "name": "文件处理",
+      "icon": "folder",
+      "color": "#22d3ee",
+      "desc": "资源提取、文本查找与替换",
+      "count": 10
+    },
+    {
+      "id": "contest",
+      "name": "竞赛实战",
+      "icon": "trophy",
+      "color": "#facc15",
+      "desc": "AWD 工具与竞赛脚本",
+      "count": 25
+    },
+    {
+      "id": "env",
+      "name": "环境与服务",
+      "icon": "server",
+      "color": "#4ade80",
+      "desc": "Web 环境、数据库、Git 等基础设施",
+      "count": 4
+    },
+    {
+      "id": "wireless",
+      "name": "无线与硬件",
+      "icon": "wifi",
+      "color": "#c084fc",
+      "desc": "无线审计、硬件 IO 分析",
+      "count": 2
+    },
+    {
+      "id": "online",
+      "name": "在线资源",
+      "icon": "link",
+      "color": "#94a3b8",
+      "desc": "在线工具与训练平台",
+      "count": 46
+    },
+    {
+      "id": "media",
+      "name": "多媒体",
+      "icon": "music",
+      "color": "#fb923c",
+      "desc": "音频编辑与频谱分析",
+      "count": 1
+    },
+    {
+      "id": "other",
+      "name": "其他工具",
+      "icon": "package",
+      "color": "#64748b",
+      "desc": "扩展工具与自动发现项",
+      "count": 2
+    }
+  ],
+  "tools": [
+    {
+      "id": "nmap",
+      "name": "Nmap 端口扫描",
+      "category": "recon",
+      "path": "端口扫描\\nmap-6.25\\nmap.exe",
+      "kind": "exe",
+      "desc": "经典网络端口与服务识别扫描器",
+      "tags": [
+        "端口",
+        "扫描",
+        "服务识别"
+      ],
+      "terminal": true,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 2145792,
+      "missingDeps": []
+    },
+    {
+      "id": "yujian15",
+      "name": "御剑 1.5 后台扫描",
+      "category": "recon",
+      "path": "御剑1.5\\New御剑1.5.exe",
+      "kind": "exe",
+      "desc": "后台目录扫描与指纹识别工具",
+      "tags": [
+        "目录扫描",
+        "后台"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 151552,
+      "missingDeps": []
+    },
+    {
+      "id": "yujian_scan",
+      "name": "御剑后台扫描珍藏版",
+      "category": "recon",
+      "path": "御剑后台扫描珍藏版\\御剑后台扫描工具.exe",
+      "kind": "exe",
+      "desc": "后台路径爆破与指纹识别",
+      "tags": [
+        "目录扫描",
+        "后台"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 87040,
+      "missingDeps": []
+    },
+    {
+      "id": "yujian_crawler",
+      "name": "御剑网站爬虫",
+      "category": "recon",
+      "path": "网站爬虫\\yujian\\御剑1.5.exe",
+      "kind": "exe",
+      "desc": "御剑网站爬虫版本",
+      "tags": [
+        "爬虫",
+        "信息收集"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 151552,
+      "missingDeps": []
+    },
+    {
+      "id": "fastresolver",
+      "name": "FastResolver 主机解析",
+      "category": "recon",
+      "path": "注入工具\\fastresolver\\FastResolver.exe",
+      "kind": "exe",
+      "desc": "批量 IP 与主机名互查",
+      "tags": [
+        "DNS",
+        "主机名"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 38496,
+      "missingDeps": []
+    },
+    {
+      "id": "burp",
+      "name": "Burp Suite Pro 1.5.18",
+      "category": "web",
+      "path": "漏洞利用\\burpsuite_pro_v1.5.18\\BurpLoader.jar",
+      "kind": "jar",
+      "desc": "Web 渗透代理与抓包改包工具",
+      "tags": [
+        "抓包",
+        "代理",
+        "渗透"
+      ],
+      "terminal": false,
+      "needs": [
+        "java"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 32182,
+      "missingDeps": []
+    },
+    {
+      "id": "awvs",
+      "name": "Acunetix AWVS",
+      "category": "web",
+      "path": "漏洞扫描\\AWVS\\wvs.exe",
+      "kind": "exe",
+      "desc": "Web 漏洞扫描器",
+      "tags": [
+        "漏洞扫描",
+        "Web"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 6521608,
+      "missingDeps": []
+    },
+    {
+      "id": "wvs",
+      "name": "WVS 1.24",
+      "category": "web",
+      "path": "漏洞扫描\\WVS 1.24.121\\WVS 1.24.121.exe",
+      "kind": "exe",
+      "desc": "经典 Web 漏洞扫描器",
+      "tags": [
+        "漏洞扫描",
+        "Web"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 2385920,
+      "missingDeps": []
+    },
+    {
+      "id": "yakit",
+      "name": "Yakit 安全平台",
+      "category": "web",
+      "path": "漏洞扫描\\yakit\\Yakit.exe",
+      "kind": "exe",
+      "desc": "国产综合安全测试平台",
+      "tags": [
+        "安全测试",
+        "综合"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 172913664,
+      "missingDeps": []
+    },
+    {
+      "id": "antsword",
+      "name": "蚁剑 AntSword",
+      "category": "web",
+      "path": "蚁剑\\AntSword-Loader-v4.0.3-win32-x64\\AntSword.exe",
+      "kind": "exe",
+      "desc": "WebShell 管理客户端",
+      "tags": [
+        "WebShell",
+        "管理"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 93986304,
+      "missingDeps": []
+    },
+    {
+      "id": "sqlmap",
+      "name": "SQLMap 注入检测",
+      "category": "web",
+      "path": "sqlmap\\sqlmap.py",
+      "kind": "py",
+      "desc": "自动化 SQL 注入检测与利用",
+      "tags": [
+        "SQL注入",
+        "自动化"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 11205,
+      "missingDeps": []
+    },
+    {
+      "id": "sqlmap_mp",
+      "name": "SQLMap 备选副本",
+      "category": "web",
+      "path": "sqlMP\\sqlmap.py",
+      "kind": "py",
+      "desc": "SQL 注入检测工具副本",
+      "tags": [
+        "SQL注入"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 21632,
+      "missingDeps": []
+    },
+    {
+      "id": "githack",
+      "name": "GitHack 源码泄露",
+      "category": "web",
+      "path": "GitHack-master\\GitHack.py",
+      "kind": "py",
+      "desc": "检测 .git 源码泄露并还原",
+      "tags": [
+        "源码泄露",
+        "Git"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 813,
+      "missingDeps": []
+    },
+    {
+      "id": "ds_store_exp",
+      "name": "DS_Store 泄露利用",
+      "category": "web",
+      "path": "ds_store_exp-master\\ds_store_exp.py",
+      "kind": "py",
+      "desc": "DS_Store 文件泄露利用",
+      "tags": [
+        "源码泄露",
+        "DS_Store"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 3552,
+      "missingDeps": []
+    },
+    {
+      "id": "teleport",
+      "name": "Teleport Ultra 爬虫",
+      "category": "web",
+      "path": "网站爬虫\\Teleport Ultra\\ultra.exe",
+      "kind": "exe",
+      "desc": "整站镜像与网站爬虫",
+      "tags": [
+        "爬虫",
+        "镜像"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 1118208,
+      "missingDeps": []
+    },
+    {
+      "id": "phpstudy",
+      "name": "phpStudy Pro",
+      "category": "web",
+      "path": "phpstudy\\phpstudy_pro\\COM\\phpstudy_pro.exe",
+      "kind": "exe",
+      "desc": "一键搭建 PHP/MySQL 运行环境",
+      "tags": [
+        "环境",
+        "PHP",
+        "MySQL"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 2093056,
+      "missingDeps": []
+    },
+    {
+      "id": "hfs",
+      "name": "HFS 文件服务器",
+      "category": "web",
+      "path": "服务器架设\\HFS\\hfs.exe",
+      "kind": "exe",
+      "desc": "轻量 HTTP 文件共享服务器",
+      "tags": [
+        "HTTP",
+        "文件共享"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 868864,
+      "missingDeps": []
+    },
+    {
+      "id": "suibo74",
+      "name": "随波逐流 CTF 编码工具 V7.4",
+      "category": "crypto",
+      "path": "随波逐流\\[随波逐流]CTF编码工具 V7.4_20260708.exe",
+      "kind": "exe",
+      "desc": "国产 CTF 编码解码加解密全家桶",
+      "tags": [
+        "编码",
+        "解码",
+        "加解密"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 92667201,
+      "missingDeps": []
+    },
+    {
+      "id": "suibo73",
+      "name": "随波逐流 CTF 编码工具 V7.3",
+      "category": "crypto",
+      "path": "随波逐流\\[随波逐流]CTF编码工具 V7.3 20260506\\[随波逐流]CTF编码工具 V7.3 20260506.exe",
+      "kind": "exe",
+      "desc": "CTF 编码工具 V7.3 版本",
+      "tags": [
+        "编码",
+        "解码"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 92504909,
+      "missingDeps": []
+    },
+    {
+      "id": "suibo_qr",
+      "name": "随波逐流 二维码识别 V2.0",
+      "category": "crypto",
+      "path": "随波逐流\\[随波逐流]二维码识别工具V2.0 20250710\\[随波逐流]二维码识别工具V2.0 20250710.exe",
+      "kind": "exe",
+      "desc": "二维码识别与解码工具",
+      "tags": [
+        "二维码",
+        "识别"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 66282270,
+      "missingDeps": []
+    },
+    {
+      "id": "ctf_tools",
+      "name": "CTF-Tools v1.2.5",
+      "category": "crypto",
+      "path": "编码解码\\CTF-Tools-v1.2.5\\CTF-Tools\\CTF-Tools.exe",
+      "kind": "exe",
+      "desc": "集成式 CTF 编解码工具集",
+      "tags": [
+        "综合",
+        "CTF"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 33906993,
+      "missingDeps": []
+    },
+    {
+      "id": "ctf_crack",
+      "name": "CTFcrack 编码破解",
+      "category": "crypto",
+      "path": "编码解码\\CTFcryptoCrack\\run.bat",
+      "kind": "bat",
+      "desc": "Java 编写的 CTF 编码破解工具",
+      "tags": [
+        "编码",
+        "破解"
+      ],
+      "terminal": false,
+      "needs": [
+        "java"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 23,
+      "missingDeps": []
+    },
+    {
+      "id": "stegsolve",
+      "name": "StegSolve 图片分析",
+      "category": "crypto",
+      "path": "编码解码\\Stegsolve.jar",
+      "kind": "jar",
+      "desc": "经典图片隐写分析工具",
+      "tags": [
+        "隐写",
+        "图片"
+      ],
+      "terminal": false,
+      "needs": [
+        "java"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 312271,
+      "missingDeps": []
+    },
+    {
+      "id": "ascii_swap",
+      "name": "ASCII 码随心换",
+      "category": "crypto",
+      "path": "编码解码\\ASCII码随心换v3.0.0.1.exe",
+      "kind": "exe",
+      "desc": "ASCII 与进制快速转换",
+      "tags": [
+        "ASCII",
+        "进制"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 278528,
+      "missingDeps": []
+    },
+    {
+      "id": "codeview",
+      "name": "CodeView 乱码查看器",
+      "category": "crypto",
+      "path": "编码解码\\CodeView v2.22[乱码查看器].exe",
+      "kind": "exe",
+      "desc": "多编码文本查看与转换",
+      "tags": [
+        "编码",
+        "乱码"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 277504,
+      "missingDeps": []
+    },
+    {
+      "id": "caesar_fence",
+      "name": "凯撒/栅栏密码转换",
+      "category": "crypto",
+      "path": "编码解码\\凯撒-栅栏密码转换.exe",
+      "kind": "exe",
+      "desc": "凯撒与栅栏密码加解密",
+      "tags": [
+        "凯撒",
+        "栅栏"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 145920,
+      "missingDeps": []
+    },
+    {
+      "id": "xiaokui",
+      "name": "小葵编码工具",
+      "category": "crypto",
+      "path": "编码解码\\小葵.exe",
+      "kind": "exe",
+      "desc": "轻量编码转换工具",
+      "tags": [
+        "编码"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 49224,
+      "missingDeps": []
+    },
+    {
+      "id": "watermark",
+      "name": "WaterMark 水印工具",
+      "category": "crypto",
+      "path": "编码解码\\WaterMark.exe",
+      "kind": "exe",
+      "desc": "文本与图片水印处理",
+      "tags": [
+        "水印"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 192512,
+      "missingDeps": []
+    },
+    {
+      "id": "tool_exe",
+      "name": "编码解码 tool.exe",
+      "category": "crypto",
+      "path": "编码解码\\tool.exe",
+      "kind": "exe",
+      "desc": "编码解码综合小工具",
+      "tags": [
+        "编码"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 415232,
+      "missingDeps": []
+    },
+    {
+      "id": "converter",
+      "name": "Converter 编码转换",
+      "category": "crypto",
+      "path": "编码解码\\Converter\\Converter.exe",
+      "kind": "exe",
+      "desc": "编码转换工具",
+      "tags": [
+        "编码"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 208384,
+      "missingDeps": []
+    },
+    {
+      "id": "textforever",
+      "name": "TextForever 文本处理",
+      "category": "crypto",
+      "path": "编码解码\\TextForever\\TextForever.exe",
+      "kind": "exe",
+      "desc": "文本编码转换与处理",
+      "tags": [
+        "编码",
+        "文本"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 577536,
+      "missingDeps": []
+    },
+    {
+      "id": "superdic",
+      "name": "SuperDic 字典生成",
+      "category": "crypto",
+      "path": "编码解码\\加密解密\\superdic.exe",
+      "kind": "exe",
+      "desc": "社工字典生成工具",
+      "tags": [
+        "字典",
+        "社工"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 356352,
+      "missingDeps": []
+    },
+    {
+      "id": "rsatool",
+      "name": "RSATool 参数分析",
+      "category": "crypto",
+      "path": "密码学\\RSATools\\RSATool.exe",
+      "kind": "exe",
+      "desc": "RSA 参数分析与计算",
+      "tags": [
+        "RSA",
+        "密码学"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 610304,
+      "missingDeps": []
+    },
+    {
+      "id": "rsatool2",
+      "name": "RSATool2 v17",
+      "category": "crypto",
+      "path": "密码学\\RSATool2v17.exe",
+      "kind": "exe",
+      "desc": "RSA 工具 v17",
+      "tags": [
+        "RSA"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 61440,
+      "missingDeps": []
+    },
+    {
+      "id": "stegsolve_hide",
+      "name": "StegSolve 隐写版",
+      "category": "stego",
+      "path": "信息隐藏\\Stegsolve\\run.bat",
+      "kind": "bat",
+      "desc": "图片隐写分析（信息隐藏目录版）",
+      "tags": [
+        "隐写",
+        "图片"
+      ],
+      "terminal": false,
+      "needs": [
+        "java"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 24,
+      "missingDeps": []
+    },
+    {
+      "id": "steghide",
+      "name": "Steghide",
+      "category": "stego",
+      "path": "信息隐藏\\steghide\\steghide.exe",
+      "kind": "exe",
+      "desc": "JPEG/BMP 隐写嵌入与提取",
+      "tags": [
+        "隐写",
+        "JPEG"
+      ],
+      "terminal": true,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 595968,
+      "missingDeps": []
+    },
+    {
+      "id": "f5",
+      "name": "F5 隐写提取",
+      "category": "stego",
+      "path": "信息隐藏\\f5\\f5.jar",
+      "kind": "jar",
+      "desc": "F5 JPEG 隐写提取工具",
+      "tags": [
+        "隐写",
+        "JPEG"
+      ],
+      "terminal": true,
+      "needs": [
+        "java"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 80157,
+      "missingDeps": []
+    },
+    {
+      "id": "jphide",
+      "name": "JPHide/JPSeek",
+      "category": "stego",
+      "path": "信息隐藏\\jphs05\\Jphswin.exe",
+      "kind": "exe",
+      "desc": "JPEG 隐写嵌入与检测",
+      "tags": [
+        "隐写",
+        "JPEG"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 112128,
+      "missingDeps": []
+    },
+    {
+      "id": "lsb_hide",
+      "name": "LSB_hide",
+      "category": "stego",
+      "path": "信息隐藏\\LSB_hide\\LSB_hide.exe",
+      "kind": "exe",
+      "desc": "LSB 最低有效位隐写",
+      "tags": [
+        "隐写",
+        "LSB"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 57344,
+      "missingDeps": []
+    },
+    {
+      "id": "pngcheck",
+      "name": "pngcheck",
+      "category": "stego",
+      "path": "信息隐藏\\pngcheck\\pngcheck.exe",
+      "kind": "exe",
+      "desc": "PNG 文件结构校验",
+      "tags": [
+        "PNG",
+        "校验"
+      ],
+      "terminal": true,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 378304,
+      "missingDeps": []
+    },
+    {
+      "id": "snow",
+      "name": "Snow 文本隐写",
+      "category": "stego",
+      "path": "信息隐藏\\snow\\SNOW.EXE",
+      "kind": "exe",
+      "desc": "空格隐写嵌入与提取",
+      "tags": [
+        "隐写",
+        "空格"
+      ],
+      "terminal": true,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 62464,
+      "missingDeps": []
+    },
+    {
+      "id": "bftools",
+      "name": "Bftools 盲水印",
+      "category": "stego",
+      "path": "信息隐藏\\bftools\\bftools.exe",
+      "kind": "exe",
+      "desc": "图片盲水印处理",
+      "tags": [
+        "盲水印",
+        "图片"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 9216,
+      "missingDeps": []
+    },
+    {
+      "id": "stegdetect",
+      "name": "StegDetect",
+      "category": "stego",
+      "path": "信息隐藏\\stegdetect-0.4-for-Windows\\stegdetect.exe",
+      "kind": "exe",
+      "desc": "JPEG 隐写检测",
+      "tags": [
+        "隐写",
+        "检测"
+      ],
+      "terminal": true,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 1113600,
+      "missingDeps": []
+    },
+    {
+      "id": "wbstego",
+      "name": "wbStego4.3",
+      "category": "stego",
+      "path": "信息隐藏\\wbStego4.3open\\wbStego4.3open.exe",
+      "kind": "exe",
+      "desc": "多格式隐写工具",
+      "tags": [
+        "隐写"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 966656,
+      "missingDeps": []
+    },
+    {
+      "id": "mp3stego_enc",
+      "name": "MP3Stego 编码",
+      "category": "stego",
+      "path": "信息隐藏\\MP3Stego_1_1_18\\MP3Stego\\MP3StegoEncode.exe",
+      "kind": "exe",
+      "desc": "MP3 音频隐写嵌入",
+      "tags": [
+        "音频隐写",
+        "MP3"
+      ],
+      "terminal": true,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 348160,
+      "missingDeps": []
+    },
+    {
+      "id": "mp3stego_dec",
+      "name": "MP3Stego 解码",
+      "category": "stego",
+      "path": "信息隐藏\\MP3Stego_1_1_18\\MP3Stego\\MP3StegoDecode.exe",
+      "kind": "exe",
+      "desc": "MP3 音频隐写提取",
+      "tags": [
+        "音频隐写",
+        "MP3"
+      ],
+      "terminal": true,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 233472,
+      "missingDeps": []
+    },
+    {
+      "id": "ntfsinfo",
+      "name": "NTFSInfo",
+      "category": "stego",
+      "path": "信息隐藏\\NTFSInfo\\NTFSInfo.exe",
+      "kind": "exe",
+      "desc": "NTFS 数据流信息查看",
+      "tags": [
+        "NTFS",
+        "数据流"
+      ],
+      "terminal": true,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 806912,
+      "missingDeps": []
+    },
+    {
+      "id": "dd",
+      "name": "dd for Windows",
+      "category": "stego",
+      "path": "信息隐藏\\dd\\dd.exe",
+      "kind": "exe",
+      "desc": "磁盘与文件块复制转换",
+      "tags": [
+        "dd",
+        "取证"
+      ],
+      "terminal": true,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 355328,
+      "missingDeps": []
+    },
+    {
+      "id": "sonic",
+      "name": "Sonic Visualiser",
+      "category": "stego",
+      "path": "信息隐藏\\sonic-visualiser-2.5\\Sonic Visualiser.exe",
+      "kind": "exe",
+      "desc": "音频频谱可视化分析",
+      "tags": [
+        "音频",
+        "频谱"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 11831808,
+      "missingDeps": []
+    },
+    {
+      "id": "wireshark",
+      "name": "Wireshark",
+      "category": "forensics",
+      "path": "wireshark\\Wireshark.exe",
+      "kind": "exe",
+      "desc": "网络流量协议分析",
+      "tags": [
+        "流量",
+        "抓包"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 8183360,
+      "missingDeps": []
+    },
+    {
+      "id": "wireshark_portable",
+      "name": "Wireshark Portable",
+      "category": "forensics",
+      "path": "流量分析\\WiresharkPortable\\WiresharkPortable.exe",
+      "kind": "exe",
+      "desc": "便携版 Wireshark",
+      "tags": [
+        "流量"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 414324,
+      "missingDeps": []
+    },
+    {
+      "id": "networkminer",
+      "name": "NetworkMiner 2.0",
+      "category": "forensics",
+      "path": "流量分析\\NetworkMiner_2-0\\NetworkMiner.exe",
+      "kind": "exe",
+      "desc": "网络取证与文件还原",
+      "tags": [
+        "流量",
+        "取证"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 257712,
+      "missingDeps": []
+    },
+    {
+      "id": "socketsniff",
+      "name": "SocketSniff",
+      "category": "forensics",
+      "path": "流量分析\\socketsniff\\SocketSniff.exe",
+      "kind": "exe",
+      "desc": "进程 Socket 通信监视",
+      "tags": [
+        "流量",
+        "监视"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 49248,
+      "missingDeps": []
+    },
+    {
+      "id": "spdebugger",
+      "name": "SimpleProgramDebugger",
+      "category": "forensics",
+      "path": "内存分析\\simpleprogramdebugger-x64\\SimpleProgramDebugger.exe",
+      "kind": "exe",
+      "desc": "进程调试输出监视",
+      "tags": [
+        "调试",
+        "内存"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 128208,
+      "missingDeps": []
+    },
+    {
+      "id": "dllexp",
+      "name": "DLL Export Viewer",
+      "category": "forensics",
+      "path": "内存分析\\dllexp\\dllexp.exe",
+      "kind": "exe",
+      "desc": "DLL 导出函数查看",
+      "tags": [
+        "DLL",
+        "逆向"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 48736,
+      "missingDeps": []
+    },
+    {
+      "id": "diffimg",
+      "name": "DiffImg 图片比对",
+      "category": "forensics",
+      "path": "文件比对\\diffimg_cn\\diffimg.exe",
+      "kind": "exe",
+      "desc": "图片差异比对",
+      "tags": [
+        "图片",
+        "比对"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 6402560,
+      "missingDeps": []
+    },
+    {
+      "id": "wirelesskeyview",
+      "name": "WirelessKeyView",
+      "category": "forensics",
+      "path": "密码工具\\wirelesskeyview-x64\\WirelessKeyView.exe",
+      "kind": "exe",
+      "desc": "导出本机无线密码",
+      "tags": [
+        "无线",
+        "凭据"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 149200,
+      "missingDeps": []
+    },
+    {
+      "id": "chromepass",
+      "name": "ChromePass",
+      "category": "forensics",
+      "path": "密码工具\\chromepass\\ChromePass.exe",
+      "kind": "exe",
+      "desc": "导出 Chrome 保存的密码",
+      "tags": [
+        "浏览器",
+        "凭据"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 237264,
+      "missingDeps": []
+    },
+    {
+      "id": "mailpv",
+      "name": "MailPassView",
+      "category": "forensics",
+      "path": "密码工具\\mailpv\\mailpv.exe",
+      "kind": "exe",
+      "desc": "导出邮件客户端密码",
+      "tags": [
+        "邮件",
+        "凭据"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": false,
+      "size": 0,
+      "missingDeps": []
+    },
+    {
+      "id": "routerpassview",
+      "name": "RouterPassView",
+      "category": "forensics",
+      "path": "密码工具\\routerpassview\\RouterPassView.exe",
+      "kind": "exe",
+      "desc": "导出路由器配置密码",
+      "tags": [
+        "路由器",
+        "凭据"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": false,
+      "size": 0,
+      "missingDeps": []
+    },
+    {
+      "id": "sniffpass",
+      "name": "SniffPass",
+      "category": "forensics",
+      "path": "密码工具\\sniffpass-x64\\SniffPass.exe",
+      "kind": "exe",
+      "desc": "网络密码嗅探",
+      "tags": [
+        "嗅探",
+        "凭据"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 98304,
+      "missingDeps": []
+    },
+    {
+      "id": "vncpassview",
+      "name": "VNCPassView",
+      "category": "forensics",
+      "path": "密码工具\\vncpassview\\VNCPassView.exe",
+      "kind": "exe",
+      "desc": "导出 VNC 密码",
+      "tags": [
+        "VNC",
+        "凭据"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": false,
+      "size": 0,
+      "missingDeps": []
+    },
+    {
+      "id": "ida64",
+      "name": "IDA Pro 7.0 (64 位)",
+      "category": "reverse",
+      "path": "IDA_Pro_v7.0_Portable\\ida64.exe",
+      "kind": "exe",
+      "desc": "业界标准反汇编与逆向分析",
+      "tags": [
+        "反汇编",
+        "逆向"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 3968512,
+      "missingDeps": []
+    },
+    {
+      "id": "ida32",
+      "name": "IDA Pro 7.0 (32 位)",
+      "category": "reverse",
+      "path": "IDA_Pro_v7.0_Portable\\ida.exe",
+      "kind": "exe",
+      "desc": "IDA 32 位版本",
+      "tags": [
+        "反汇编",
+        "逆向"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 3970048,
+      "missingDeps": []
+    },
+    {
+      "id": "ida66",
+      "name": "IDA Pro 6.6",
+      "category": "reverse",
+      "path": "逆向综合\\IDAPro6.6\\idaq.exe",
+      "kind": "exe",
+      "desc": "经典 IDA 6.6 版本",
+      "tags": [
+        "反汇编",
+        "逆向"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 3189760,
+      "missingDeps": []
+    },
+    {
+      "id": "e010",
+      "name": "010 Editor",
+      "category": "reverse",
+      "path": "010editor\\010Editor.exe",
+      "kind": "exe",
+      "desc": "十六进制编辑器与模板解析",
+      "tags": [
+        "十六进制",
+        "编辑器"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 7007744,
+      "missingDeps": []
+    },
+    {
+      "id": "pycharm",
+      "name": "PyCharm 2026.1.2",
+      "category": "reverse",
+      "path": "pycharm\\PyCharm 2026.1.2\\bin\\pycharm64.exe",
+      "kind": "exe",
+      "desc": "Python 集成开发环境",
+      "tags": [
+        "Python",
+        "IDE"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 1486184,
+      "missingDeps": []
+    },
+    {
+      "id": "apkide",
+      "name": "ApkIDE 少月版",
+      "category": "reverse",
+      "path": "安卓逆向\\apkide\\ApkIDE少月版.exe",
+      "kind": "exe",
+      "desc": "APK 反编译与修改",
+      "tags": [
+        "APK",
+        "反编译"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 718336,
+      "missingDeps": []
+    },
+    {
+      "id": "jdgui",
+      "name": "JD-GUI",
+      "category": "reverse",
+      "path": "安卓逆向\\jd-gui-windows-1.4.0\\jd-gui.exe",
+      "kind": "exe",
+      "desc": "Java 反编译查看器",
+      "tags": [
+        "Java",
+        "反编译"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 8896775,
+      "missingDeps": []
+    },
+    {
+      "id": "jeb",
+      "name": "JEB 1.5",
+      "category": "reverse",
+      "path": "安卓逆向\\jeb-1.5.201404100_modified_by_scz(20140711)\\64-bits\\jeb_wincon.bat",
+      "kind": "bat",
+      "desc": "Android 逆向分析平台",
+      "tags": [
+        "Android",
+        "逆向"
+      ],
+      "terminal": false,
+      "needs": [
+        "java"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 1268,
+      "missingDeps": []
+    },
+    {
+      "id": "dex2jar",
+      "name": "dex2jar",
+      "category": "reverse",
+      "path": "安卓逆向\\dex2jar\\d2j-dex2jar.bat",
+      "kind": "bat",
+      "desc": "DEX 转 JAR 工具",
+      "tags": [
+        "Android",
+        "DEX"
+      ],
+      "terminal": true,
+      "needs": [
+        "java"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 837,
+      "missingDeps": []
+    },
+    {
+      "id": "winhex",
+      "name": "WinHex 17.8",
+      "category": "reverse",
+      "path": "winhex17.8\\WinHex\\WinHex.exe",
+      "kind": "exe",
+      "desc": "十六进制编辑器",
+      "tags": [
+        "十六进制"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": false,
+      "size": 0,
+      "missingDeps": []
+    },
+    {
+      "id": "androidkiller",
+      "name": "AndroidKiller v1.3.1",
+      "category": "reverse",
+      "path": "安卓逆向\\AndroidKiller_v1.3.1\\AndroidKiller.exe",
+      "kind": "exe",
+      "desc": "APK 逆向集成工具",
+      "tags": [
+        "Android",
+        "APK"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": false,
+      "size": 0,
+      "missingDeps": []
+    },
+    {
+      "id": "archpr",
+      "name": "ARCHPR 压缩包恢复",
+      "category": "crack",
+      "path": "暴力破解\\ARCHPR\\ARCHPR.exe",
+      "kind": "exe",
+      "desc": "ZIP/RAR 压缩包密码恢复",
+      "tags": [
+        "压缩包",
+        "破解"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 2633384,
+      "missingDeps": []
+    },
+    {
+      "id": "sevenzip_cracker",
+      "name": "7zCracker",
+      "category": "crack",
+      "path": "暴力破解\\7zcracker\\7zcracker.exe",
+      "kind": "exe",
+      "desc": "7z 压缩包密码破解",
+      "tags": [
+        "压缩包",
+        "破解"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 15872,
+      "missingDeps": []
+    },
+    {
+      "id": "ziperello",
+      "name": "Ziperello",
+      "category": "crack",
+      "path": "暴力破解\\Ziperello\\Ziperello.exe",
+      "kind": "exe",
+      "desc": "ZIP 密码恢复",
+      "tags": [
+        "ZIP",
+        "破解"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 855040,
+      "missingDeps": []
+    },
+    {
+      "id": "arpr",
+      "name": "ARPR 压缩包破解",
+      "category": "crack",
+      "path": "rar_kack\\ARPR.EXE",
+      "kind": "exe",
+      "desc": "RAR 密码恢复",
+      "tags": [
+        "RAR",
+        "破解"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 462848,
+      "missingDeps": []
+    },
+    {
+      "id": "hashcat",
+      "name": "Hashcat 3.6",
+      "category": "crack",
+      "path": "编码解码\\md5解密工具\\hashcat-3.6.0\\hashcat64.exe",
+      "kind": "exe",
+      "desc": "GPU 哈希破解工具",
+      "tags": [
+        "哈希",
+        "破解"
+      ],
+      "terminal": true,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 681472,
+      "missingDeps": []
+    },
+    {
+      "id": "reshacker",
+      "name": "Resource Hacker",
+      "category": "file",
+      "path": "资源提取\\ResHacker\\ResHacker.exe",
+      "kind": "exe",
+      "desc": "PE 资源查看与编辑",
+      "tags": [
+        "资源",
+        "PE"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 484030,
+      "missingDeps": []
+    },
+    {
+      "id": "resourcesextract",
+      "name": "ResourcesExtract",
+      "category": "file",
+      "path": "资源提取\\resourcesextract-x64\\ResourcesExtract.exe",
+      "kind": "exe",
+      "desc": "从 PE 提取资源文件",
+      "tags": [
+        "资源提取"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 55392,
+      "missingDeps": []
+    },
+    {
+      "id": "dotnetres",
+      "name": "DotNetResourcesExtract",
+      "category": "file",
+      "path": "资源提取\\dotnetresourcesextract\\DotNetResourcesExtract.exe",
+      "kind": "exe",
+      "desc": "提取 .NET 程序资源",
+      "tags": [
+        "资源",
+        ".NET"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 28672,
+      "missingDeps": []
+    },
+    {
+      "id": "multiextractor",
+      "name": "MultiExtractor",
+      "category": "file",
+      "path": "资源提取\\MultiExtractor\\MultiExtractor.exe",
+      "kind": "exe",
+      "desc": "多格式资源提取",
+      "tags": [
+        "资源提取"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 330328,
+      "missingDeps": []
+    },
+    {
+      "id": "extractor",
+      "name": "Extractor 2.5",
+      "category": "file",
+      "path": "资源提取\\Extractor2.5\\Extractor.exe",
+      "kind": "exe",
+      "desc": "文件资源提取",
+      "tags": [
+        "资源提取"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 450048,
+      "missingDeps": []
+    },
+    {
+      "id": "resbuild",
+      "name": "ResBuild",
+      "category": "file",
+      "path": "资源提取\\ResBuild\\ResBuild.exe",
+      "kind": "exe",
+      "desc": "资源重建工具",
+      "tags": [
+        "资源"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 1146880,
+      "missingDeps": []
+    },
+    {
+      "id": "resxplor",
+      "name": "Resxplor",
+      "category": "file",
+      "path": "资源提取\\Resxplorcn\\Resxplor,1.exe",
+      "kind": "exe",
+      "desc": "资源查看器",
+      "tags": [
+        "资源"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 207360,
+      "missingDeps": []
+    },
+    {
+      "id": "fileseek",
+      "name": "FileSeek",
+      "category": "file",
+      "path": "文本处理\\FileSeek\\FileSeek.exe",
+      "kind": "exe",
+      "desc": "文件内容快速搜索",
+      "tags": [
+        "搜索",
+        "文本"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 2852328,
+      "missingDeps": []
+    },
+    {
+      "id": "findstr",
+      "name": "FindStr 字符串查找",
+      "category": "file",
+      "path": "文本处理\\FindStr\\Findstr.exe",
+      "kind": "exe",
+      "desc": "字符串查找工具",
+      "tags": [
+        "查找",
+        "文本"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 679936,
+      "missingDeps": []
+    },
+    {
+      "id": "strreplace",
+      "name": "字符串查找替换",
+      "category": "file",
+      "path": "文本处理\\字符串查找替换\\字符串查找替换.exe",
+      "kind": "exe",
+      "desc": "批量字符串查找替换",
+      "tags": [
+        "文本",
+        "替换"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 378880,
+      "missingDeps": []
+    },
+    {
+      "id": "awd_h1m",
+      "name": "AWD-H1M-PRO",
+      "category": "contest",
+      "path": "攻防对抗\\awd-h1m-pro\\awd-h1m-pro.exe",
+      "kind": "exe",
+      "desc": "AWD 攻防自动化辅助",
+      "tags": [
+        "AWD",
+        "攻防"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 9905152,
+      "missingDeps": []
+    },
+    {
+      "id": "navicat",
+      "name": "Navicat Premium 15",
+      "category": "env",
+      "path": "综合工具\\Navicat Premium 15\\navicat.exe",
+      "kind": "exe",
+      "desc": "数据库管理客户端",
+      "tags": [
+        "数据库",
+        "MySQL"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 57057200,
+      "missingDeps": []
+    },
+    {
+      "id": "hash_tool",
+      "name": "Hash 1.0.4",
+      "category": "env",
+      "path": "综合工具\\hash\\Hash_1.0.4_2.exe",
+      "kind": "exe",
+      "desc": "文件哈希计算工具",
+      "tags": [
+        "哈希"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 68096,
+      "missingDeps": []
+    },
+    {
+      "id": "git_bash",
+      "name": "Git Bash",
+      "category": "env",
+      "path": "综合工具\\Git\\Git\\git-bash.exe",
+      "kind": "exe",
+      "desc": "Git 命令行环境",
+      "tags": [
+        "Git",
+        "终端"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 138656,
+      "missingDeps": []
+    },
+    {
+      "id": "clean",
+      "name": "CleanAfterMe",
+      "category": "env",
+      "path": "综合工具\\cleanafterme\\CleanAfterMe.exe",
+      "kind": "exe",
+      "desc": "系统痕迹清理",
+      "tags": [
+        "痕迹清理"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 39424,
+      "missingDeps": []
+    },
+    {
+      "id": "ewsa",
+      "name": "EWSA 无线审计",
+      "category": "wireless",
+      "path": "无线安全\\EWSA\\EWSA.exe",
+      "kind": "exe",
+      "desc": "无线网络密码审计",
+      "tags": [
+        "无线",
+        "审计"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 4797419,
+      "missingDeps": []
+    },
+    {
+      "id": "deviceio",
+      "name": "DeviceIOView",
+      "category": "wireless",
+      "path": "硬件安全\\deviceioview-x64\\DeviceIOView.exe",
+      "kind": "exe",
+      "desc": "设备 IO 控制监视",
+      "tags": [
+        "硬件",
+        "驱动"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 116432,
+      "missingDeps": []
+    },
+    {
+      "id": "audacity",
+      "name": "Audacity",
+      "category": "media",
+      "path": "音频\\Audacity\\audacity.exe",
+      "kind": "exe",
+      "desc": "音频编辑与频谱分析",
+      "tags": [
+        "音频",
+        "编辑"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 12676096,
+      "missingDeps": []
+    },
+    {
+      "id": "lantern",
+      "name": "Lantern",
+      "category": "other",
+      "path": "科学上网\\Lantern\\lantern.exe",
+      "kind": "exe",
+      "desc": "网络加速工具",
+      "tags": [
+        "网络"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 13734176,
+      "missingDeps": []
+    },
+    {
+      "id": "shadowsocks",
+      "name": "Shadowsocks",
+      "category": "other",
+      "path": "科学上网\\Shadowsocks\\Shadowsocks.exe",
+      "kind": "exe",
+      "desc": "代理客户端",
+      "tags": [
+        "代理"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 305664,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-01",
+      "name": "2进制文本转换ascii",
+      "category": "contest",
+      "path": "竞赛脚本\\2进制文本转换ascii.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 1537,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-02",
+      "name": "4字节16进制转浮点",
+      "category": "contest",
+      "path": "竞赛脚本\\4字节16进制转浮点.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 404,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-03",
+      "name": "base64异或",
+      "category": "contest",
+      "path": "竞赛脚本\\base64异或.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 310,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-04",
+      "name": "base64批量加解密",
+      "category": "contest",
+      "path": "竞赛脚本\\base64批量加解密.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 2698,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-05",
+      "name": "base64爬虫",
+      "category": "contest",
+      "path": "竞赛脚本\\base64爬虫.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 659,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-06",
+      "name": "base64隐写",
+      "category": "contest",
+      "path": "竞赛脚本\\base64隐写.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 1589,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-07",
+      "name": "Base家族加解密",
+      "category": "contest",
+      "path": "竞赛脚本\\Base家族加解密.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 4458,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-08",
+      "name": "base自动连续解密脚本",
+      "category": "contest",
+      "path": "竞赛脚本\\base自动连续解密脚本.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 1072,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-09",
+      "name": "crc32",
+      "category": "contest",
+      "path": "竞赛脚本\\crc32.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 652,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-10",
+      "name": "crc爆破",
+      "category": "contest",
+      "path": "竞赛脚本\\crc爆破.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 650,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-11",
+      "name": "ICMP",
+      "category": "contest",
+      "path": "竞赛脚本\\ICMP.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 1275,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-12",
+      "name": "ICMP数据包data长度提取",
+      "category": "contest",
+      "path": "竞赛脚本\\ICMP数据包data长度提取.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 264,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-13",
+      "name": "IIS文件上传",
+      "category": "contest",
+      "path": "竞赛脚本\\IIS文件上传.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 1121,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-14",
+      "name": "md5",
+      "category": "contest",
+      "path": "竞赛脚本\\md5.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 548,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-15",
+      "name": "md5爆破",
+      "category": "contest",
+      "path": "竞赛脚本\\md5爆破.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 548,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-16",
+      "name": "sm2",
+      "category": "contest",
+      "path": "竞赛脚本\\sm2.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 1249,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-17",
+      "name": "ssh弱口令加提取flag",
+      "category": "contest",
+      "path": "竞赛脚本\\ssh弱口令加提取flag.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 504,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-18",
+      "name": "TLL隐写",
+      "category": "contest",
+      "path": "竞赛脚本\\TLL隐写.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 500,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-19",
+      "name": "一元二次方程",
+      "category": "contest",
+      "path": "竞赛脚本\\一元二次方程.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 355,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-20",
+      "name": "字符串统计",
+      "category": "contest",
+      "path": "竞赛脚本\\字符串统计.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 358,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-21",
+      "name": "字频统计",
+      "category": "contest",
+      "path": "竞赛脚本\\字频统计.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 404,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-22",
+      "name": "正常盲注",
+      "category": "contest",
+      "path": "竞赛脚本\\正常盲注.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 2470,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-23",
+      "name": "自动提交flag",
+      "category": "contest",
+      "path": "竞赛脚本\\自动提交flag.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 929,
+      "missingDeps": []
+    },
+    {
+      "id": "竞赛脚本-24",
+      "name": "键鼠控制",
+      "category": "contest",
+      "path": "竞赛脚本\\键鼠控制.py",
+      "kind": "py",
+      "desc": "竞赛常用 Python 脚本，点击后在新终端中运行",
+      "tags": [
+        "竞赛脚本"
+      ],
+      "terminal": true,
+      "needs": [
+        "python"
+      ],
+      "auto": false,
+      "exists": true,
+      "size": 11052,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-01",
+      "name": "163 QQ社工库",
+      "category": "online",
+      "path": "在线工具\\163 QQ社工库.url",
+      "kind": "url",
+      "desc": "在线资源：163 QQ社工库",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 54,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-02",
+      "name": "16进制求MD5",
+      "category": "online",
+      "path": "在线工具\\16进制求MD5.url",
+      "kind": "url",
+      "desc": "在线资源：16进制求MD5",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 61,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-03",
+      "name": "70SEC社工库",
+      "category": "online",
+      "path": "在线工具\\70SEC社工库.url",
+      "kind": "url",
+      "desc": "在线资源：70SEC社工库",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 45,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-04",
+      "name": "AAencode",
+      "category": "online",
+      "path": "在线工具\\AAencode.url",
+      "kind": "url",
+      "desc": "在线资源：AAencode",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 62,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-05",
+      "name": "ADFGVX密码",
+      "category": "online",
+      "path": "在线工具\\ADFGVX密码.url",
+      "kind": "url",
+      "desc": "在线资源：ADFGVX密码",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 144,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-06",
+      "name": "AES解密",
+      "category": "online",
+      "path": "在线工具\\AES解密.url",
+      "kind": "url",
+      "desc": "在线资源：AES解密",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 75,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-07",
+      "name": "ASCII",
+      "category": "online",
+      "path": "在线工具\\ASCII.url",
+      "kind": "url",
+      "desc": "在线资源：ASCII",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 178,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-08",
+      "name": "Base编码解码",
+      "category": "online",
+      "path": "在线工具\\Base编码解码.url",
+      "kind": "url",
+      "desc": "在线资源：Base编码解码",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 52,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-09",
+      "name": "CRC32",
+      "category": "online",
+      "path": "在线工具\\CRC32.url",
+      "kind": "url",
+      "desc": "在线资源：CRC32",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 55,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-10",
+      "name": "C段查询网站",
+      "category": "online",
+      "path": "在线工具\\C段查询网站.url",
+      "kind": "url",
+      "desc": "在线资源：C段查询网站",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 45,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-11",
+      "name": "JJencode",
+      "category": "online",
+      "path": "在线工具\\JJencode.url",
+      "kind": "url",
+      "desc": "在线资源：JJencode",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 65,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-12",
+      "name": "JSfuck",
+      "category": "online",
+      "path": "在线工具\\JSfuck.url",
+      "kind": "url",
+      "desc": "在线资源：JSfuck",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 60,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-13",
+      "name": "JS加密",
+      "category": "online",
+      "path": "在线工具\\JS加密.url",
+      "kind": "url",
+      "desc": "在线资源：JS加密",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 45,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-14",
+      "name": "MD5",
+      "category": "online",
+      "path": "在线工具\\MD5.url",
+      "kind": "url",
+      "desc": "在线资源：MD5",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 46,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-15",
+      "name": "MIME编码",
+      "category": "online",
+      "path": "在线工具\\MIME编码.url",
+      "kind": "url",
+      "desc": "在线资源：MIME编码",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 65,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-16",
+      "name": "Online Tools",
+      "category": "online",
+      "path": "在线工具\\Online Tools.url",
+      "kind": "url",
+      "desc": "在线资源：Online Tools",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 74,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-17",
+      "name": "ROT编码(5 13 18 47)",
+      "category": "online",
+      "path": "在线工具\\ROT编码(5 13 18 47).url",
+      "kind": "url",
+      "desc": "在线资源：ROT编码(5 13 18 47)",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 72,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-18",
+      "name": "Serpent加密解密",
+      "category": "online",
+      "path": "在线工具\\Serpent加密解密.url",
+      "kind": "url",
+      "desc": "在线资源：Serpent加密解密",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 65,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-19",
+      "name": "URL编码解码",
+      "category": "online",
+      "path": "在线工具\\URL编码解码.url",
+      "kind": "url",
+      "desc": "在线资源：URL编码解码",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 66,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-20",
+      "name": "UUencode",
+      "category": "online",
+      "path": "在线工具\\UUencode.url",
+      "kind": "url",
+      "desc": "在线资源：UUencode",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 63,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-21",
+      "name": "与佛论禅",
+      "category": "online",
+      "path": "在线工具\\与佛论禅.url",
+      "kind": "url",
+      "desc": "在线资源：与佛论禅",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 71,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-22",
+      "name": "全MD5",
+      "category": "online",
+      "path": "在线工具\\全MD5.url",
+      "kind": "url",
+      "desc": "在线资源：全MD5",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 72,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-23",
+      "name": "凯撒密码",
+      "category": "online",
+      "path": "在线工具\\凯撒密码.url",
+      "kind": "url",
+      "desc": "在线资源：凯撒密码",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 59,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-24",
+      "name": "培根密码",
+      "category": "online",
+      "path": "在线工具\\培根密码.url",
+      "kind": "url",
+      "desc": "在线资源：培根密码",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 52,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-25",
+      "name": "字符串2进制互转",
+      "category": "online",
+      "path": "在线工具\\字符串2进制互转.url",
+      "kind": "url",
+      "desc": "在线资源：字符串2进制互转",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 72,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-26",
+      "name": "找回注册网站",
+      "category": "online",
+      "path": "在线工具\\找回注册网站.url",
+      "kind": "url",
+      "desc": "在线资源：找回注册网站",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 51,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-27",
+      "name": "摩尔斯电码",
+      "category": "online",
+      "path": "在线工具\\摩尔斯电码.url",
+      "kind": "url",
+      "desc": "在线资源：摩尔斯电码",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 84,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-28",
+      "name": "栅栏密码",
+      "category": "online",
+      "path": "在线工具\\栅栏密码.url",
+      "kind": "url",
+      "desc": "在线资源：栅栏密码",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 96,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-29",
+      "name": "盲文在线解密",
+      "category": "online",
+      "path": "在线工具\\盲文在线解密.url",
+      "kind": "url",
+      "desc": "在线资源：盲文在线解密",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 62,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-30",
+      "name": "社工精准密码生成",
+      "category": "online",
+      "path": "在线工具\\社工精准密码生成.url",
+      "kind": "url",
+      "desc": "在线资源：社工精准密码生成",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 49,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-31",
+      "name": "维吉尼亚解密",
+      "category": "online",
+      "path": "在线工具\\维吉尼亚解密.url",
+      "kind": "url",
+      "desc": "在线资源：维吉尼亚解密",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 64,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-32",
+      "name": "草料二维码",
+      "category": "online",
+      "path": "在线工具\\草料二维码.url",
+      "kind": "url",
+      "desc": "在线资源：草料二维码",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 40,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-33",
+      "name": "词频分析",
+      "category": "online",
+      "path": "在线工具\\词频分析.url",
+      "kind": "url",
+      "desc": "在线资源：词频分析",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 59,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-34",
+      "name": "语言加密(将明文加密为各种语言)",
+      "category": "online",
+      "path": "在线工具\\语言加密(将明文加密为各种语言).url",
+      "kind": "url",
+      "desc": "在线资源：语言加密(将明文加密为各种语言)",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 70,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-35",
+      "name": "进制转换",
+      "category": "online",
+      "path": "在线工具\\进制转换.url",
+      "kind": "url",
+      "desc": "在线资源：进制转换",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 61,
+      "missingDeps": []
+    },
+    {
+      "id": "在线工具-36",
+      "name": "邮件头伪造",
+      "category": "online",
+      "path": "在线工具\\邮件头伪造.url",
+      "kind": "url",
+      "desc": "在线资源：邮件头伪造",
+      "tags": [
+        "在线工具"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 43,
+      "missingDeps": []
+    },
+    {
+      "id": "训练平台-01",
+      "name": "CFF攻防赛",
+      "category": "online",
+      "path": "训练平台\\CFF攻防赛.url",
+      "kind": "url",
+      "desc": "在线资源：CFF攻防赛",
+      "tags": [
+        "训练平台"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 48,
+      "missingDeps": []
+    },
+    {
+      "id": "训练平台-02",
+      "name": "i春秋",
+      "category": "online",
+      "path": "训练平台\\i春秋.url",
+      "kind": "url",
+      "desc": "在线资源：i春秋",
+      "tags": [
+        "训练平台"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 56,
+      "missingDeps": []
+    },
+    {
+      "id": "训练平台-03",
+      "name": "JarvisOJ",
+      "category": "online",
+      "path": "训练平台\\JarvisOJ.url",
+      "kind": "url",
+      "desc": "在线资源：JarvisOJ",
+      "tags": [
+        "训练平台"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 51,
+      "missingDeps": []
+    },
+    {
+      "id": "训练平台-04",
+      "name": "WeChall",
+      "category": "online",
+      "path": "训练平台\\WeChall.url",
+      "kind": "url",
+      "desc": "在线资源：WeChall",
+      "tags": [
+        "训练平台"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 49,
+      "missingDeps": []
+    },
+    {
+      "id": "训练平台-05",
+      "name": "XCTF_OJ",
+      "category": "online",
+      "path": "训练平台\\XCTF_OJ.url",
+      "kind": "url",
+      "desc": "在线资源：XCTF_OJ",
+      "tags": [
+        "训练平台"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 48,
+      "missingDeps": []
+    },
+    {
+      "id": "训练平台-06",
+      "name": "南邮网络攻防训练平台",
+      "category": "online",
+      "path": "训练平台\\南邮网络攻防训练平台.url",
+      "kind": "url",
+      "desc": "在线资源：南邮网络攻防训练平台",
+      "tags": [
+        "训练平台"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 50,
+      "missingDeps": []
+    },
+    {
+      "id": "训练平台-07",
+      "name": "实验吧",
+      "category": "online",
+      "path": "训练平台\\实验吧.url",
+      "kind": "url",
+      "desc": "在线资源：实验吧",
+      "tags": [
+        "训练平台"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 51,
+      "missingDeps": []
+    },
+    {
+      "id": "训练平台-08",
+      "name": "山东理工大学OJ平台",
+      "category": "online",
+      "path": "训练平台\\山东理工大学OJ平台.url",
+      "kind": "url",
+      "desc": "在线资源：山东理工大学OJ平台",
+      "tags": [
+        "训练平台"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 50,
+      "missingDeps": []
+    },
+    {
+      "id": "训练平台-09",
+      "name": "极客大挑战",
+      "category": "online",
+      "path": "训练平台\\极客大挑战.url",
+      "kind": "url",
+      "desc": "在线资源：极客大挑战",
+      "tags": [
+        "训练平台"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 49,
+      "missingDeps": []
+    },
+    {
+      "id": "训练平台-10",
+      "name": "网络安全实验室",
+      "category": "online",
+      "path": "训练平台\\网络安全实验室.url",
+      "kind": "url",
+      "desc": "在线资源：网络安全实验室",
+      "tags": [
+        "训练平台"
+      ],
+      "terminal": false,
+      "needs": [],
+      "auto": false,
+      "exists": true,
+      "size": 47,
+      "missingDeps": []
+    }
+  ]
+}

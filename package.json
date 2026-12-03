@@ -1,0 +1,11 @@
+{
+  "name": "lihuo",
+  "version": "1.2.0",
+  "private": true,
+  "description": "离火安全工具集成平台",
+  "scripts": {
+    "package": "python platform/packaging/build.py",
+    "package:rebuild": "python platform/packaging/build.py --rebuild-frontend",
+    "package:noweb": "python platform/packaging/build.py --skip-frontend"
+  }
+}

@@ -1,0 +1,21 @@
+# 依赖与缓存
+platform/frontend/node_modules/
+platform/weaponry/node_modules/
+**/__pycache__/
+*.py[cod]
+
+# 内置运行时（体积过大，不入库）
+platform/runtime/
+
+# 本地密钥与用户数据
+platform/agent/config.json
+lihuo-data/
+
+# 构建产物
+build/
+release/
+
+# 日志与临时文件
+*.log
+.DS_Store
+Thumbs.db

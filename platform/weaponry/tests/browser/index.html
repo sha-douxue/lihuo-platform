@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RUNNING</title>
+    <style>
+      body { font-family: "Microsoft YaHei", system-ui, sans-serif; background: #0b1220; color: #e2e8f0; padding: 28px; }
+      h1 { font-size: 18px; margin: 0 0 14px; }
+      .item { font-family: Consolas, monospace; font-size: 13px; line-height: 1.9; }
+      .pass { color: #34d399; }
+      .fail { color: #f87171; }
+      #summary { margin-top: 18px; font-size: 15px; font-weight: 700; }
+    </style>
+  </head>
+  <body>
+    <h1>CTF Weaponry · 浏览器兼容性测试</h1>
+    <div id="log"></div>
+    <div id="summary">运行中…</div>
+    <script src="../../dist/ctf-weaponry.umd.js"></script>
+    <script>
+      /** 逐项执行断言并渲染结果 */
+      const results = []
+      const log = document.getElementById('log')
+
+      function check(name, fn) {
+        try {
+          fn()
+          results.push({ name, ok: true })
+        } catch (error) {
+          results.push({ name, ok: false, detail: error && error.message ? error.message : String(error) })
+        }
+      }
+
+      async function checkAsync(name, fn) {
+        try {
+          await fn()
+          results.push({ name, ok: true })
+        } catch (error) {
+          results.push({ name, ok: false, detail: error && error.message ? error.message : String(error) })
+        }
+      }
+
+      function equal(actual, expected) {
+        if (actual !== expected) throw new Error(`期望 ${expected}，实际 ${actual}`)
+      }
+
+      async function main() {
+        const api = window.CTFWeaponry
+        if (!api) throw new Error('全局 CTFWeaponry 未加载')
+
+        check('版本号', () => equal(api.VERSION, '1.0.0'))
+        check('Base64 编码', () => equal(api.transform('base64', 'flag{hello_ctf}', false), 'ZmxhZ3toZWxsb19jdGZ9'))
+        check('Base64 解码', () => equal(api.transform('base64', '5Lit5paH', true), '中文'))
+        check('Base32 编码', () => equal(api.transform('base32', 'hello', false), 'NBSWY3DP'))
+        check('Hex 编码', () => equal(api.transform('hex', 'ABC', false), '414243'))
+        check('摩尔斯编码', () => equal(api.transform('morse', 'SOS', false), '... --- ...'))
+        check('凯撒密码', () => equal(api.transform('caesar', 'abc', false, 3), 'def'))
+        check('栅栏密码往返', () => equal(api.transform('fence', api.transform('fence', 'abcdef', false, 2), true, 2), 'abcdef'))
+        check('进制转换', () => equal(api.convertBase('ff', 16, 2), '11111111'))
+        check('大整数进制转换', () => equal(api.convertBase('12345678901234567890', 10, 16), 'AB54A98CEB1F0AD2'))
+        check('文本统计', () => equal(api.analyzeText('ab\ncd').chars, 5))
+        check('香农熵', () => equal(api.shannonEntropy('ab'), 1))
+        check('时间戳解析', () => equal(api.parseTimestamp('1700000000').iso, '2023-11-14T22:13:20.000Z'))
+        check('MD5', () => equal(api.md5Text('abc'), '900150983cd24fb0d6963f7d28e17f72'))
+        check('CRC32', () => equal(api.crc32Hex(new TextEncoder().encode('123456789')), 'cbf43926'))
+
+        await checkAsync('SHA-256', async () => {
+          const digests = await api.computeDigests('abc')
+          equal(digests.sha256, 'ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad')
+        })
+        await checkAsync('Uint8Array 输入', async () => {
+          const digest = await api.hashBytes('md5', new Uint8Array([97, 98, 99]))
+          equal(digest, '900150983cd24fb0d6963f7d28e17f72')
+        })
+        await checkAsync('非浏览器剪贴板降级', async () => {
+          // 浏览器中允许返回 true 或 false，但绝不能抛异常
+          const value = await api.copyText('test')
+          if (typeof value !== 'boolean') throw new Error('copyText 应返回布尔值')
+        })
+
+        for (const item of results) {
+          const row = document.createElement('div')
+          row.className = 'item ' + (item.ok ? 'pass' : 'fail')
+          row.textContent = `${item.ok ? 'PASS' : 'FAIL'} · ${item.name}${item.detail ? ' · ' + item.detail : ''}`
+          log.appendChild(row)
+        }
+
+        const passed = results.filter((item) => item.ok).length
+        const summary = document.getElementById('summary')
+        summary.textContent = `结果：${passed}/${results.length} 通过`
+        summary.className = passed === results.length ? 'pass' : 'fail'
+        document.title = passed === results.length ? `PASS ${passed}/${results.length}` : `FAIL ${passed}/${results.length}`
+        window.__WEAPONRY_TEST__ = { passed, total: results.length, results }
+      }
+
+      main().catch((error) => {
+        document.getElementById('summary').textContent = '执行失败：' + error.message
+        document.getElementById('summary').className = 'fail'
+        document.title = 'FAIL 0/0'
+      })
+    </script>
+  </body>
+</html>

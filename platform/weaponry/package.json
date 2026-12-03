@@ -1,0 +1,48 @@
+{
+  "name": "@ctf-toolbox/weaponry",
+  "version": "1.0.0",
+  "description": "CTF 工具箱通用武器库：编码解码、哈希、进制转换、文本分析、时间戳与 Agent 客户端，零运行时依赖",
+  "type": "module",
+  "license": "MIT",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/types/index.d.ts",
+  "unpkg": "./dist/ctf-weaponry.umd.js",
+  "jsdelivr": "./dist/ctf-weaponry.umd.js",
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs",
+      "default": "./dist/index.mjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "package.json"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/node/esm.test.mjs tests/node/cjs.test.cjs tests/node/umd.test.cjs tests/node/agent.test.mjs",
+    "test:types": "node ../frontend/node_modules/typescript/bin/tsc -p tests/typecheck/tsconfig.json",
+    "test:browser": "node tests/browser/serve.mjs",
+    "test:consumer": "node ../frontend/node_modules/vite/bin/vite.js build tests/consumer --outDir ../../.tmp/consumer --emptyOutDir --base ./",
+    "test:all": "npm test && npm run test:types && npm run test:consumer"
+  },
+  "keywords": [
+    "ctf",
+    "codec",
+    "base64",
+    "hash",
+    "md5",
+    "crc32",
+    "base-converter",
+    "agent"
+  ]
+}
